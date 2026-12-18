@@ -8,12 +8,19 @@ Lightweight and easy to run on Termux & Linux
 Run these commands one by one in your Termux terminal:
 
 Bash
+
 pkg update && pkg upgrade -y
+
 pkg install python git -y
+
 pip install pyfiglet
+
 git clone https://github.com/F4M-FS/Html_Encoder
+
 cd Html_Encoder 
+
 python Html_Encoder.py
+
 📦 Requirements
 Python 3.x
 pyfiglet
